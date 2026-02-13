@@ -24,16 +24,16 @@ The vehicle follows a predefined trajectory using:
 ## Results
 
 Speed tracking:
-![Speed Profile](controller_output/forward_speed.png)
+![Speed Profile](results/forward_speed.png)
 
 Steering command:
-![Steering](controller_output/steer_output.png)
+![Steering](results/steer_output.png)
 
 Path Following:
-![Path](controller_output/trajectory.png)
+![Path](results/trajectory.png)
 
 ## Simulation Demo
-![Demo](controller_output/demo.gif)
+![Demo](results/demo.gif)
 
 ## Future Work
 - Model Predictive Control (MPC)
